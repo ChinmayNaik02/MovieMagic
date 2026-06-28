@@ -1,0 +1,6 @@
+@GuessPlotAPI_HostAddress = http://localhost:5041
+
+GET {{GuessPlotAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
