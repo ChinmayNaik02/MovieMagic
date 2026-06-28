@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GuessPlotAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0facd03191d9ec6f7e09020ef951ba204b36232c")]
 [assembly: System.Reflection.AssemblyProductAttribute("GuessPlotAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GuessPlotAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
